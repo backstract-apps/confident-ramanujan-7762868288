@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: confident-ramanujan-7762868288-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: confident-ramanujan-7762868288
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
